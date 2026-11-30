@@ -1,3 +1,23 @@
+## **2.13.0 - 30/11/2026**
+
+### New Features
+
+- **💣 C4 Damage Preview**: In the last 10 seconds of the bomb, the HUD shows what the explosion would do to each player, using the data sent by CS2 (walls are taken into account).
+  - The part of the health bar the blast would take is slightly dimmed, in the team color, with the HP lost shown next to the health (e.g. −24)
+  - Players the blast would kill get a skull next to their health, and on the minimap
+  - Works in horizontal, vertical and clutch/duel cards, and on the standalone minimap page
+  - Nothing is shown while the bomb is being defused, or for players out of range
+  - Can be turned off with the new **C4 damage preview** option, next to Round Winner
+
+### Fixes & Improvements
+
+- **🗺️ Faceit Veto Import: Logos No Longer Swapped**: Faceit changed its match page, and the team on the right could end up with the other team's logo. The import now reads the match data straight from Faceit: every name stays with its own logo, and the BO format and match date are read reliably.
+- **⚡ Faster Faceit Team Import for Scenes**: Importing teams from a Faceit link for the Versus scene no longer waits 15 seconds.
+- **🏆 "Won the Round" Stuck on the First Round**: After a knife round or a restart (ESEA, Faceit...), the banner could stay on screen for the whole first round. It now always goes away when the next round starts.
+- **🛠️ HLAE Update Button**: The update button no longer offers a version that isn't released yet (which reinstalled the current one), and a message now tells you when an HLAE update fails.
+- **🛠️ HLAE Update**: HLAE is updated to version 2.193.2.
+
+
 ## **2.12.0 - 11/10/2026**
 
 ### New Features
